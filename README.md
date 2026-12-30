@@ -1,5 +1,5 @@
 
-# Hi 👋, I'm Girdhari Agrawal
+# Hi, I'm Girdhari Agrawal
 
 ### Software Developer | Java | Python | Backend Development | AI/ML
 
@@ -68,19 +68,6 @@ A web-based application designed to simplify interactions between patients and h
 
 ---
 
-### 🏨 Hotel Booking System
-
-A web application for managing hotel bookings and providing a simple reservation experience.
-
-**Tech:** JavaScript • Web Development
-
----
-
-## 🧠 Core CS Knowledge
-
-`Data Structures & Algorithms` • `OOP` • `DBMS` • `Operating Systems` • `Computer Networks` • `Software Engineering`
-
----
 
 ## 🏆 Achievements
 
@@ -89,17 +76,6 @@ A web application for managing hotel bookings and providing a simple reservation
 🚀 **Smart India Hackathon Finalist**
 
 🤖 **Oracle Certified Foundations Associate — Agentic AI**
-
----
-<!-- 
-## 📊 GitHub Stats
-
-![Girdhari's GitHub Stats](https://github-readme-stats.vercel.app/api?username=girdhariagrawal3148\&show_icons=true\&theme=tokyonight\&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=girdhariagrawal3148\&theme=tokyonight\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=girdhariagrawal3148\&layout=compact\&theme=tokyonight\&hide_border=true)
--->
 ---
 
 ## 🤝 Connect With Me
